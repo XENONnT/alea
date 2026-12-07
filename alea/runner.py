@@ -337,11 +337,9 @@ class Runner:
                         f"{self.poi} should be provided in generate_values",
                     )
                 h = deepcopy(self.common_hypothesis)
-                h.update(
-                    {
-                        self.poi: self.generate_values.get(self.poi),
-                    }
-                )
+                h.update({
+                    self.poi: self.generate_values.get(self.poi),
+                })
             else:
                 if not isinstance(hypothesis, dict):
                     raise ValueError(

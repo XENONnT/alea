@@ -15,12 +15,12 @@ jobs:
     steps:
       # Setup steps
       - name: Setup python
-        uses: actions/setup-python@v4.2.0
+        uses: actions/setup-python@v7
         with:
           python-version: '3.11'
 
       - name: Checkout repo
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
 
       - name: Install dependencies
         run: pip install build
